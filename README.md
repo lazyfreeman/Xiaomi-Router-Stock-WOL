@@ -10,8 +10,9 @@
 
 ## 安装步骤
 
+1. 解锁路由器 SSH 权限，可使用 [xmir-patcher](https://github.com/openwrt-xiaomi/xmir-patcher)。
 1. 通过 SSH 连接至小米路由器。
-2. 直接从 GitHub raw 执行安装脚本：
+2. 执行安装脚本：
 
 ```bash
 sh -c "$(wget -qO- https://raw.githubusercontent.com/lazyfreeman/Xiaomi-Router-Stock-WOL/main/install.sh)"
